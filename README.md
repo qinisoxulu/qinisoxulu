@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Qiniso Xulu</h1>
 <p align="center">
-  <em>Software Engineer & Founder of Vennor</em>
+  <em>Junior Software Engineer</em>
 </p>
 
 <p align="center">
